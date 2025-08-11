@@ -1,0 +1,74 @@
+/* Reset some default browser styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6em;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+/* Main container */
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+}
+
+/* Home component */
+.Home {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ProcurementForm component */
+.ProcurementForm {
+  margin-bottom: 30px;
+}
+
+.ProcurementForm form {
+  display: flex;
+  flex-direction: column;
+}
+
+.ProcurementForm textarea {
+  height: 100px;
+  margin-bottom: 10px;
+  padding: 10px;
+  resize: vertical;
+}
+
+.ProcurementForm input[type="submit"] {
+  cursor: pointer;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* ProcurementList component */
+.ProcurementList {
+  margin-bottom: 30px;
+}
+
+.ProcurementList div {
+  margin-bottom: 20px;
+}
